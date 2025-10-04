@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoMrf - Gaya Hidup Ramah Lingkungan</title>
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      background: #f4f9f4; color: #333; line-height: 1.7;
+    }
+
+    /* NAVBAR */
+    nav {
+      position: fixed; top: 0; left: 0; width: 100%;
+      background: #2e7d32; color: white;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 40px; z-index: 999;
+    }
+    nav h1 { font-size: 22px; }
+    nav ul { list-style: none; display: flex; gap: 25px; }
+    nav ul li a {
+      text-decoration: none; color: white; font-weight: 600;
+      transition: 0.3s;
+    }
+    nav ul li a:hover { color: #c8e6c9; }
+
+    /* HERO */
+    header {
+      height: 100vh;
+      background: url('header.jpg') no-repeat center/cover;
+      display: flex; flex-direction: column;
+      justify-content: center; align-items: center;
+      text-align: center; color: black;
+      padding: 20px;
+    }
+    header h2 {
+      font-size: 3rem; text-shadow: 2px 2px 5px #000;
+      animation: fadeInDown 2s ease;
+    }
+    header p {
+      font-size: 1.3rem; margin-top: 15px;
+      animation: fadeInUp 2s ease;
+      max-width: 700px;
+    }
+    @keyframes fadeInDown { from{opacity:0; transform:translateY(-50px);} to{opacity:1; transform:translateY(0);} }
+    @keyframes fadeInUp { from{opacity:0; transform:translateY(50px);} to{opacity:1; transform:translateY(0);} }
+
+    /* SECTION */
+    section {
+      padding: 100px 50px; min-height: 70vh;
+      opacity: 0; transform: translateY(30px);
+      transition: all 1s ease;
+    }
+    section.show { opacity: 1; transform: translateY(0); }
+    section h3 { font-size: 2.2rem; margin-bottom: 20px; color: #2e7d32; }
+
+    /* CONTENT WRAPPER */
+    .content {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 40px; flex-wrap: wrap;
+    }
+    .content img {
+      width: 400px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .content img:hover { transform: scale(1.05); }
+    .content p { flex: 1; font-size: 1rem; text-align: justify; }
+
+    /* FORM */
+    .form-container {
+      background: #c8e6c9; padding: 30px; border-radius: 12px;
+      max-width: 500px; margin: auto;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .form-container input, .form-container button {
+      width: 100%; padding: 12px; margin: 10px 0;
+      border-radius: 8px; border: none; font-size: 1rem;
+    }
+    .form-container input { border: 1px solid #388e3c; }
+    .form-container button {
+      background: #2e7d32; color: white; font-weight: bold; cursor: pointer;
+      transition: 0.3s;
+    }
+    .form-container button:hover { background: #1b5e20; }
+
+    /* FOOTER */
+    footer {
+      text-align: center; padding: 20px; background: #2e7d32; color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h1>EcoMrf</h1>
+    <ul>
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#pengertian">Pengertian</a></li>
+      <li><a href="#tips">Tips</a></li>
+      <li><a href="#form">Daftar</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home">
+    <h2>EcoMrf - Gaya Hidup Ramah Lingkungan</h2>
+    <p>Menjaga bumi bukan hanya tugas pemerintah, tapi juga tanggung jawab kita semua. 
+    Dengan gaya hidup ramah lingkungan, kita bisa mengurangi polusi, menyelamatkan energi, 
+    dan menjaga bumi tetap hijau untuk generasi berikutnya. 🌍</p>
+  </header>
+
+  <!-- PENGERTIAN -->
+  <section id="pengertian">
+    <h3>Apa Itu Gaya Hidup Ramah Lingkungan?</h3>
+    <div class="content">
+      <p>
+        Gaya hidup ramah lingkungan adalah serangkaian kebiasaan yang dilakukan untuk
+        mengurangi dampak buruk terhadap alam. Contoh sederhana bisa dimulai dari rumah:
+        memisahkan sampah organik dan anorganik, menggunakan barang yang dapat dipakai ulang,
+        hingga mengurangi penggunaan plastik sekali pakai. Semakin banyak orang yang sadar,
+        semakin besar dampak positif bagi bumi kita.  
+        <br><br>
+        Selain itu, dengan pola hidup hijau, kita juga menjaga kesehatan diri sendiri. 
+        Misalnya, bersepeda atau berjalan kaki tidak hanya ramah lingkungan, tetapi juga 
+        menyehatkan tubuh. Dengan begitu, kita bisa berkontribusi ganda: menjaga bumi sekaligus menjaga kesehatan.
+      </p>
+      <img src="gmbr1.jpg" alt="Lingkungan Hijau">
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips">
+    <h3>Tips Hidup Ramah Lingkungan</h3>
+    <div class="content">
+      <p>
+        Hidup ramah lingkungan bisa dimulai dengan hal-hal kecil yang konsisten. 
+        Misalnya, membawa tas belanja sendiri setiap kali ke supermarket, menggunakan botol minum 
+        yang bisa diisi ulang, dan mematikan listrik saat tidak dipakai.  
+        <br><br>
+        Beberapa tips lainnya antara lain:  
+        🌱 Tanam pohon di halaman rumah untuk mengurangi polusi udara.  
+        🌱 Gunakan transportasi umum atau kendaraan ramah lingkungan.  
+        🌱 Kurangi makanan instan berkemasan plastik.  
+        🌱 Mendukung produk lokal yang ramah lingkungan.  
+      </p>
+      <img src="gmbr2.jpg" alt="Tips Lingkungan">
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section id="form">
+    <h3>Daftar Jadi Relawan Lingkungan</h3>
+    <div class="form-container">
+      <form id="formRelawan">
+        <input type="text" id="nama" placeholder="Masukkan nama kamu" required>
+        <input type="email" id="email" placeholder="Masukkan email kamu" required>
+        <button type="submit">Daftar</button>
+      </form>
+      <p id="hasil"></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 EcoMrf | Gaya Hidup Ramah Lingkungan</p>
+  </footer>
+
+  <script>
+    // Animasi Scroll
+    const sections = document.querySelectorAll("section");
+    window.addEventListener("scroll", () => {
+      sections.forEach(sec => {
+        const rect = sec.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          sec.classList.add("show");
+        }
+      });
+    });
+
+    // Form interaktif
+    const form = document.getElementById("formRelawan");
+    const hasil = document.getElementById("hasil");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nama = document.getElementById("nama").value;
+      hasil.textContent = `Terima kasih ${nama}, kamu resmi jadi bagian EcoMrf! 🌱`;
+      form.reset();
+    });
+  </script>
+</body>
+</html>
